@@ -1,0 +1,37 @@
+branch_name,rep_name,units,revenue_zar,gross_profit_zar,profit_rank
+Cape Town,Representative CPT-4,205,53062341.02,4633449.95,1
+Cape Town,Representative CPT-3,201,52059634.9,4599423.47,2
+Cape Town,Representative CPT-6,189,49820340.99,4454748.49,3
+Cape Town,Representative CPT-1,201,52475086.84,4417983.83,4
+Cape Town,Representative CPT-2,194,49258338.52,4316650.97,5
+Cape Town,Representative CPT-5,179,46425071.15,4158390.4,6
+Centurion,Representative CEN-3,259,70633459.96,8285133.71,1
+Centurion,Representative CEN-2,230,63942501.63,7471887.43,2
+Centurion,Representative CEN-6,205,55980278.43,6635863.1,3
+Centurion,Representative CEN-1,211,54645600.78,6312012.34,4
+Centurion,Representative CEN-5,188,50673700.41,6036986.53,5
+Centurion,Representative CEN-4,195,52407111.31,5916050.48,6
+Durban,Representative DBN-1,167,47267914.64,3529825.4,1
+Durban,Representative DBN-3,160,41511481.01,3181864.02,2
+Durban,Representative DBN-4,153,37581641.38,2876692.66,3
+Durban,Representative DBN-6,151,38810828.07,2751315.96,4
+Durban,Representative DBN-5,160,39384170.46,2713352.78,5
+Durban,Representative DBN-2,147,36442012.05,2543228.73,6
+Johannesburg,Representative JHB-5,219,59064636.89,5544315.76,1
+Johannesburg,Representative JHB-4,232,60126327.05,5465897.32,2
+Johannesburg,Representative JHB-6,224,58474658.67,5415226.65,3
+Johannesburg,Representative JHB-2,227,59224639.43,5238304.52,4
+Johannesburg,Representative JHB-3,227,58851951.37,5096662.44,5
+Johannesburg,Representative JHB-1,220,56763607.62,4966130.83,6
+Midrand,Representative MID-3,196,50805250.22,3541406.94,1
+Midrand,Representative MID-4,183,47439666.25,3471952.53,2
+Midrand,Representative MID-1,191,48597740.88,3144146.09,3
+Midrand,Representative MID-6,197,48026695.66,2980662.68,4
+Midrand,Representative MID-2,172,44002029.42,2837575.51,5
+Midrand,Representative MID-5,165,41241687.81,2689380.87,6
+Pretoria,Representative PTA-2,229,59276482.25,6894585.65,1
+Pretoria,Representative PTA-5,228,59534222.2,6647864.66,2
+Pretoria,Representative PTA-3,223,58721849.71,6597606.6,3
+Pretoria,Representative PTA-1,235,60443966.62,6568009.7,4
+Pretoria,Representative PTA-4,222,58347539.41,6540376.75,5
+Pretoria,Representative PTA-6,234,61447249.42,6493759.85,6

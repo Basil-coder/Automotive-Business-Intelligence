@@ -1,0 +1,25 @@
+branch_name,age_band,units,stock_cost_zar
+Cape Town,0-30,54,11761354.8
+Cape Town,31-60,10,2484783.33
+Cape Town,61-90,6,1195215.05
+Cape Town,91+,50,12230732.88
+Centurion,0-30,47,11045473.83
+Centurion,31-60,17,3768809.79
+Centurion,61-90,5,850621.09
+Centurion,91+,52,13315551.85
+Durban,0-30,43,9934639.58
+Durban,31-60,22,4829214.14
+Durban,61-90,9,1856029.84
+Durban,91+,40,10458603.8
+Johannesburg,0-30,52,12803744.44
+Johannesburg,31-60,21,4814780.4
+Johannesburg,61-90,7,1591305.3
+Johannesburg,91+,47,10822687.13
+Midrand,0-30,43,10913654.51
+Midrand,31-60,16,3655605.37
+Midrand,61-90,12,2817750.78
+Midrand,91+,47,10773668.31
+Pretoria,0-30,55,12570266.26
+Pretoria,31-60,15,4011384.99
+Pretoria,61-90,10,2158665.58
+Pretoria,91+,50,11572849.72
