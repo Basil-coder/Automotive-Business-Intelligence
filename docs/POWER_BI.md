@@ -1,6 +1,6 @@
-# Phase 2 — Power BI Desktop build guide
+# Power BI Desktop build and refresh guide
 
-The files are ready for import; a PBIX is not included. Open Power BI Desktop on Windows.
+The [completed PBIX report](../report/Automotive-Business-Intelligence.pbix) is included. Open it in Power BI Desktop on Windows. This guide describes the model and can also be used to rebuild from generated CSVs. Before refreshing on a different PC, adjust the CSV paths in Power Query to the generated data/model folder. Some example measure names in this guide differ from the report (e.g. Revenue ZAR corresponds to Total Revenue).
 
 ## 1. Load the model
 Use Get data > Text/CSV for these seven files in data/model: dim_branch, dim_date, dim_vehicle, dim_representative, fact_sales, fact_target and vw_inventory_status. Do not import fact_inventory alongside the snapshot for this report; that table exists in the database for lineage and historical analysis.
